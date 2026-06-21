@@ -1,0 +1,17 @@
+# Bỏ qua các file môi trường và bảo mật
+.env
+
+# Bỏ qua môi trường ảo của Python
+venv/
+env/
+
+# Bỏ qua các file cache tự sinh của Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Bỏ qua thư mục chứa dữ liệu Vector Database (ChromaDB)
+vector_storage/
+
+# Bỏ qua hệ điều hành sinh ra (nếu dùng máy Mac)
+.DS_Store
